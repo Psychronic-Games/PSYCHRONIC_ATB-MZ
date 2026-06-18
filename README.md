@@ -2,13 +2,14 @@
 
 ATB Visual Bar v1.4 - Visual overlay for TPB battles with improved skill icons
 
-## What This Is
+## What It Does
 
-This repository contains a standalone **RPG Maker MZ plugin** from Psychronic.
+Adds a visual ATB bar that shows battler turn progress. Works with RPG Maker MZ's built-in "Time Progress (Wait)" battle system.
 
-## Plugin File
+## Compatibility
 
-- `PSYCHRONIC_ATB-MZ.js`
+- RPG Maker MZ
+- JavaScript plugin for `js/plugins/`
 
 ## Installation
 
@@ -20,11 +21,11 @@ This repository contains a standalone **RPG Maker MZ plugin** from Psychronic.
 
 This version was exported from the RPG Reactor Complex template source plugin folder.
 
-Current source version: 1.4
-
 ## Author
 
 Psychronic
+
+https://psychronic.itch.io
 
 ## License
 
